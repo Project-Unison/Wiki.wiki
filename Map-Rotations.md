@@ -1,151 +1,396 @@
-We have following maps on rotation:
+<!---
+Here is our map rotation.
 
-```
-adf_bigrock
-adf_decoy
-adf_mannworks
-arena_backlot_rc2
-arena_badlands
-arena_badtower
-arena_blackwood_valley
-arena_granary
-arena_lumberyard
-arena_metro_a5
-arena_nucleus
-arena_offblast_final
-arena_ravine
-arena_seashore_rc1c
-arena_sawmill
-arena_tinyrock
-arena_watchtower
-arena_well
-arena_flask
-arena_floodgate
-cp_amaranth
-cp_conifer_rc3
-cp_coppice_rc1
-cp_degrootkeep
-cp_dustbowl
-cp_edifice_rc1
-cp_egypt_final
-cp_ferrum_rc1
-cp_furnace_rc1
-cp_gorge
-cp_gravelpit
-cp_junction_final
-cp_mojave_b2
-cp_mountainlab
-cp_overgrown_rc8
-cp_paris_b3
-cp_steel
-ctf_2fort
-ctf_arroyo_b9_fix1
-ctf_casbah
-ctf_doublecross
-ctf_downstream_b8
-ctf_giants_rc3
-ctf_landfall
-ctf_mercy
-ctf_overlook_b1
-ctf_pelican_peak
-ctf_sawmill
-ctf_sweetwater_redux_b2
-ctf_turbine
-ctf_urbanbrook_rc
-ctf_well
-ctf_wildfire_rc
-ctf_isotope_final
-cp_5gorge
-cp_antiquity_b18
-cp_axle_rc1
-cp_badlands
-cp_canaveral_5cp_rc4
-cp_cardinal_rc1a
-cp_warmfront
-cp_entropy_b3
-cp_foundry
-cp_freight_final1
-cp_fastlane
-cp_glassworks_rc7a
-cp_kalinka_rc6a
-cp_logjam_rc12f
-cp_mannbase_rc2a
-cp_mist_rc1e
-cp_powerhouse_fix
-cp_reckoner_rc6
-cp_granary
-cp_sultry_b8
-cp_tidal_v4
-cp_well
-cp_yukon_final
-dom_flood2_redux_rc2
-dom_oilcanyon
-dom_parley
-dom_hydro
-dom_krepost
-dom_badwater
-dom_degrootkeep
-kotf_brickyard
-kotf_district
-koth_warmtic_f10
-koth_bagel_rc6
-koth_badlands
-koth_chasm_b1
-koth_coalplant_b7
-koth_conveyance_rc3b
-koth_daenam_b12
-koth_harvestalpine_v3b
-koth_highpass
-koth_kemptown_rc3a
-koth_king
-koth_lakeside_final
-koth_luftangriff_b5a
-koth_maple_ridge_rc2
-koth_moonshine_rc
-koth_nucleus
-koth_occult_rc6
-koth_proot_b6b
-koth_quarry_rc5
-koth_relic_rc3
-koth_rotunda_c1
-koth_sawmill
-koth_sharkbay_rc2
-koth_skyward_b2
-koth_slaughter_b2a
-koth_synthetic_rc6a
-koth_product_final
-koth_frigid
-koth_stronghold_b1
-pl_badwater
-pl_problitz_rc2
-pl_eruption_b13
-pl_frontier_final
-pl_goldrush
-pl_highwood_b19
-pl_hoodoo_final
-pl_jinn
-pl_manngrove_rc5
-pl_oasis_rc3
-pl_ridgetech_rc1a
-pl_thundermountain
-pl_upward
-pl_shoreleave_rc2
-pl_vigil_rc10
-pl_effigy_rc2
-pl_waste_v2
-plr_aulli_b2b
-plr_frostfell_a10
-plr_hacksaw_rc1b
-plr_hierarch_rc2b
-plr_hightower
-plr_nightfall_final
-plr_pipeline
-sd_doomsday
-tc_hydro
-td_caper
-vip_badwater
-vip_harbor
-vip_mineside
-vip_trainyard
-vips_arena
-```
+# Note
+* Last Updated: June 29, 2023
+* **Map name with bold** means that map is added for this season.
+* __Map name with underline__ means that map is added for this season.
+* ~~Map name with strikethrough~~ means that map is removed for this season.
+
+# List of Maps
+### Arena
+* Backlot
+* Badlands
+* Badtower
+* Blackwood Valley
+* Granary
+* Lumberyard
+* Metro
+* Nucleus
+* Offblast
+* Ravine
+* Seashore
+* Sawmill
+* Tinyrock
+* Watchtower
+* Well
+
+#### Four-Team Arena
+* **4Walls**
+* Flask
+* Floodgate
+
+### Attack & Defend
+* **Alloy**
+* Amaranth
+* Conifer
+* Coppice
+* DeGroot Keep
+* Dustbowl
+* Edifice
+* Egypt
+* Ferrum
+* Furnace
+* Gorge
+* Gravel Pit
+* Junction
+* Mojave
+* Mountain Lab
+* Overgrown
+* Paris
+* Steel
+
+### Capture the Flag
+* **2Fort Jungle**
+* Arroyo
+* Casbah
+* Double Cross
+* __Downstream__
+* Giants
+* Landfall
+* Mercy
+* __Overlook__
+* Pelican Peak
+* Sawmill
+* Sweetwater Redux
+* Turbine
+* Urbanbrook
+* Well
+* Wildfire
+
+#### Tug-o-war CTF
+* Isotope
+
+#### Control Points
+* 5Gorge
+* Antiquity
+* Axle
+* Lushlands
+* Canaveral
+* Cardinal
+* Warmfront
+* Entropy
+* Foundry
+* Freight
+* Fastlane
+* Glassworks
+* Kalinka
+* Logjam
+* **Mainline**
+* Mist
+* Powerhouse Fix
+* Reckoner
+* Granary
+* Sultry
+* Tidal
+* Well
+* Yukon
+
+### Domination
+* Flood2 Redux
+* Oil Canyon
+* Parley
+
+#### Four-Team Domination
+* Hydro
+* Krepost
+* Badwater
+* DeGroot Keep
+
+### King of the Flag
+* Brickyard
+* District
+* **Timbertown**
+
+### King of the Hill
+* Warmtic
+* Bagel
+* Badlands
+* Chasm
+* Coalplant
+* **Combustion**
+* Conveyance Springs
+* Daenam
+* **Hangar**
+* Harvest Alpine
+* Highpass
+* Kemptown
+* King
+* Lakeside
+* Luftangriff
+* Maple Ridge
+* Moonshine
+* Nucleus
+* Occult
+* Proot
+* Quarry
+* Relic
+* Rotunda
+* Sawmill
+* Sharkbay
+* Skyward
+* Slaughter
+* Synthetic
+* Product
+
+#### Four-Team KOTH
+* Frigid
+* Stronghold
+
+### Payload
+* Badwater Basin
+* **Corrode**
+* Problitz
+* Eruption
+* Frontier
+* Gold Rush
+* **Hat Factory**
+* Highwood
+* Hoodoo
+* Jinn
+* __Manngrove__
+* __Midwest__
+* Oasis
+* Ridgetech
+* **Rumble**
+* Thunder Mountain
+* **Abandoned Upward**
+* Shoreleave
+* Vigil
+
+#### Tug-o-war Payload
+* Effigy
+* Waste
+
+#### Payload Race
+* Aulli
+* Frostfell
+* Hacksaw
+* Hierarch
+* Hightower
+* Nightfall
+* Pipeline
+
+### Special Delivery
+* Doomsday
+
+### Territorial Control
+* Hydro
+
+### Territorial Domination
+* Caper
+
+### VIP Mode
+* Badwater Basin
+* Blackstone Harbor
+* Mineside
+* Trainyard
+
+#### VIP Survival
+* Arena
+--->
+
+Here is our map rotation.
+
+# Note
+* Last Updated: June 29, 2023
+* **Map name with bold** means that map is added for this season.
+* __Map name with underline__ means that map is added for this season.
+* ~~Map name with strikethrough~~ means that map is removed for this season.
+
+# List of Maps
+### Attack & Defend CTF
+* Bigrock
+* Decoy
+* Mannworks
+
+### Arena
+* Backlot
+* Badlands
+* Badtower
+* Blackwood Valley
+* Granary
+* Lumberyard
+* Metro
+* Nucleus
+* Offblast
+* Ravine
+* Seashore
+* Sawmill
+* Tinyrock
+* Watchtower
+* Well
+
+#### Four-Team Arena
+* Flask
+* Floodgate
+
+### Attack & Defend
+* Amaranth
+* Conifer
+* Coppice
+* DeGroot Keep
+* Dustbowl
+* Edifice
+* Egypt
+* Ferrum
+* Furnace
+* Gorge
+* Gravel Pit
+* Junction
+* Mojave
+* Mountain Lab
+* Overgrown
+* Paris
+* Steel
+
+### Capture the Flag
+* 2Fort
+* Arroyo
+* Casbah
+* Double Cross
+* Downstream
+* Giants
+* Landfall
+* Mercy
+* Overlook
+* Pelican Peak
+* Sawmill
+* Sweetwater Redux
+* Turbine
+* Urbanbrook
+* Well
+* Wildfire
+
+#### Tug-o-war CTF
+* Isotope
+
+#### Control Points
+* 5Gorge
+* Antiquity
+* Axle
+* Badlands
+* Canaveral
+* Cardinal
+* Warmfront
+* Entropy
+* Foundry
+* Freight
+* Fastlane
+* Glassworks
+* Kalinka
+* Logjam
+* Mist
+* Powerhouse Fix
+* Reckoner
+* Granary
+* Sultry
+* Tidal
+* Well
+* Yukon
+
+### Domination
+* Flood2 Redux
+* Oil Canyon
+* Parley
+
+#### Four-Team Domination
+* Hydro
+* Krepost
+* Badwater
+* DeGroot Keep
+
+### King of the Flag
+* Brickyard
+* District
+
+### King of the Hill
+* Warmtic
+* Bagel
+* Badlands
+* Chasm
+* Coalplant
+* Conveyance Springs
+* Daenam
+* Harvest Alpine
+* Highpass
+* Kemptown
+* King
+* Lakeside
+* Luftangriff
+* Maple Ridge
+* Moonshine
+* Nucleus
+* Occult
+* Proot
+* Quarry
+* Relic
+* Rotunda
+* Sawmill
+* Sharkbay
+* Skyward
+* Slaughter
+* Synthetic
+* Product
+
+#### Four-Team KOTH
+* Frigid
+* Stronghold
+
+### Payload
+* Badwater Basin
+* Problitz
+* Eruption
+* Frontier
+* Gold Rush
+* Highwood
+* Hoodoo
+* Jinn
+* Manngrove
+* Oasis
+* Ridgetech
+* Thunder Mountain
+* Upward
+* Shoreleave
+* Vigil
+
+#### Tug-o-war Payload
+* Effigy
+* Waste
+
+#### Payload Race
+* Aulli
+* Frostfell
+* Hacksaw
+* Hierarch
+* Hightower
+* Nightfall
+* Pipeline
+
+### Special Delivery
+* Doomsday
+
+### Territorial Control
+* Hydro
+
+### Territorial Domination
+* Caper
+
+### VIP Mode
+* Badwater Basin
+* Blackstone Harbor
+* Mineside
+* Trainyard
+
+#### VIP Survival
+* Arena
