@@ -1,7 +1,6 @@
 Make sure you have read this page before reporting any bugs.
 # Known Issues
-### The sound is not playing for Unused Announcer!
-It is known bug. However that feature is obsolete and WILL be removed on next future update. Sorry.
+None at the moment.
 
 # Common Troubleshooting
 ### Some props and textures are missing/There is red ERROR and Purple/black texture!
