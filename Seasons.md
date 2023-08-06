@@ -1,4 +1,4 @@
-Seasons are the main feature of Project Unison. On every season, it introduces new contents such as new maps, new pools, new gamemodes or new features. Each season has it's own unique theme. For example, Season 01: Evergreen is the forest themed which most maps are greenified due to unknown type missile 'Evergreen'.
+Seasons are the main feature of Project Unison. On every season, it introduces new contents such as new maps, new pools or new features. Each season has it's own unique theme. For example, Season 01: Evergreen is the forest themed which most maps are greenified due to unknown type missile 'Evergreen'.
 
 # List of Seasons
 | Season | Duration | Theme | Additional Note |
