@@ -1,4 +1,4 @@
-Seasons are the main feature of Project Unison. On every season, it introduces new contents such as new maps, new pools or new features. Each season has it's own unique theme. For example, Season 01: Evergreen is the forest themed which most maps are greenified due to unknown type missile 'Evergreen'.
+Seasons are the main feature of Project Unison. On every season, it introduces new contents such as new maps, new pools or new features. Each season has it's own unique theme. For example, Season 01: Evergreen is the forest themed which most maps are greenified due to unknown type missile 'Evergreen'. Every Seasons has Midseason patch happens on every 5th week of season, which includes three new community maps. Some patch may include new Live TF2/Community Maps.
 
 # List of Seasons
 | Season | Duration | Additional Note |
