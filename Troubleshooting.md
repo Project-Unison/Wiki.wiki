@@ -1,6 +1,7 @@
 Make sure you have read this page before reporting any bugs.
 # Known Issues
-None at the moment.
+### Server stuttering
+I'm trying my best to resolve stuttering issue, and will try to fix it as soon as possible.
 
 # Common Troubleshooting
 ### Some props and textures are missing/There is red ERROR and Purple/black texture!
