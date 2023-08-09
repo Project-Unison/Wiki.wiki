@@ -3,8 +3,8 @@ Seasons are the main feature of Project Unison. On every season, it introduces n
 # List of Seasons
 | Season | Duration | Theme | Additional Note |
 | ------ | -------- | ----- | --------------- |
-| Season 01: Evergreen | June 1, 2023 ~ August 3, 2023 | Forest, Greenified | - | 
-| Season 02: Legends | August ??, 2023 ~ October ??, 2023 | Urban, Night | Map Pool system implemented |
-| ERROR | October ??, 2023 ~ December ??, 2023 | ERROR | Alert: Data breach detected |
-| Season 04: Borders | December ??, 2023 ~ February ??, 2023 | Autumn, Winter | - |
+| Season 01: Evergreen | June 1, 2023 ~ August 3, 2023 | - | 
+| Season 02: Legends | August 7, 2023 ~ October 9, 2023 | Map Pool system implemented |
+| Season 03: Breach | October 9, 2023 ~ December 11, 2023 | - |
+| Season 04: Borders | December 11, 2023 ~ February ??, 2023 | - |
 | Season 05: ??? | TBD | February ??, 2023 ~ April ??, 2023 | Not decided as of now |
