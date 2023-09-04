@@ -4,4 +4,4 @@
 # List of Official Servers
 | Server Name | Game | Description | Server IP |
 | ----------- | ---- | ----------- | --------- |
-| Hi-Speed New-Old Weapons Pack | Team Fortress 2 Classic | New-Old Weapons Pack server with Hi-Speed technology applied for fast-paced gameplay | [18.176.30.187:27015](https://project-unison.github.io/connect/nowp) |
+| Hi-Speed Custom Weapons | Team Fortress 2 Classic | New-Old Weapons Pack server with Hi-Speed technology applied for fast-paced gameplay | [45.76.192.35:27015](https://project-unison.github.io/connect/nowp) |
