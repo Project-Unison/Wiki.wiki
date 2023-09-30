@@ -1,1 +1,1 @@
-Map Rotation has been moved! To see all Map Rotation Team Fortress 2 Classic, [see here](https://raw.githubusercontent.com/Project-Unison/Map-Rotations/main/tf2classic/cfg/mapcycle.txt).
+Coming Soon
