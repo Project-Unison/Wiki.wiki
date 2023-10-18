@@ -5,3 +5,5 @@ This project is based on Obsidian Conflict, a Source Engine cooperative multipla
 The plot is set to somewhere around 20XX, when Combine captured most of the universe with the aid of several leaders from other worlds, and your mission is to kick Combine out of the world and liberate all of the world from Combine's invasion.
 
 This project intends to provide the complete PvE experience which no one achieved that goal.
+
+Unlike Project Unison, the server has been relocated to Singapore to gain more players around the world.
