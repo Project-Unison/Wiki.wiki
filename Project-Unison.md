@@ -3,3 +3,5 @@
 The server was initially on Japan, but was frequently moved due to lack of popularity. Server was also present on India, USA, and Europe, but they were also shut down due to lack of popularity.
 
 This server used New-Old Weapons Pack, and was officially featured on New-Old Weapons Pack server list. However there was attempt to replace custom weapons with several custom weapons mod named 'Crossworld Custom Weapons' (Formerly Unity Custom Weapons), but was cancelled due to cease of operation, and now it is available [here](https://github.com/Project-Unison/Crossworld-Custom-Weapons).
+
+A revival project, Project Unison R is currently on development.
