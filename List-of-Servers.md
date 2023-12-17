@@ -3,12 +3,9 @@
 
 # List of Official Servers
 None at the moment.
-<!---
-### Project Unison R
-| Server Name | Game | Description | Server IP |
-| ----------- | ---- | ----------- | --------- |
-| Custom Weapons | [Team Fortress 2 Classic](https://tf2classic.com) | TF2 Classic server featuring Reagy's Knockout Custom Weapons with 100% compatibility while resolving the problem related to official Knockout Custom Weapons server. Semi-official approval pending. | [](https://project-unison.github.io/connect/soon) |
---->
-<!---
+
+### Project Unison Revival
+[You can find server here.](https://tf2classic.org/serverlist/?host=22)
+
 ### Project Unison Re:berte
---->
+Coming soon!
