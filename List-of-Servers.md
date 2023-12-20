@@ -2,8 +2,8 @@
 **Beware of fake servers lurking around your Server Browser!** It is recommended to find official servers right here, since the servers listed here are all official.
 
 # List of Official Servers
-### Project Unison Revival
+### Team Fortress 2 Classic
 [You can find server here.](https://tf2classic.org/serverlist/?host=22)
 
-### Project Unison Re:berte
+### Obsidian Conflict
 Coming soon!
