@@ -1,7 +1,0 @@
-***Project Unison*** (formerly known as ***Roon's Server***) was the dedicated server aiming to be replacement of fast-paced PvP games such as Overwatch 2, Apex Legends, VALORANT and much more. This project started initially on January 19, 2023 and shut down on September 30, 2023 due to lack of interest on operating the server. It included some features from recent hero-shooter games, including fast-paced PvP by increasing movement speed for all-class, and shorter respawn time compared with Team Fortress 2, as well as some of Live TF2 weapons with several community weapons.
-
-The server was initially on Japan, but was frequently moved due to lack of popularity. Server was also present on India, USA, and Europe, but they were also shut down due to lack of popularity.
-
-This server used New-Old Weapons Pack, and was officially featured on New-Old Weapons Pack server list. However there was attempt to replace custom weapons with several custom weapons mod named 'Crossworld Custom Weapons' (Formerly Unity Custom Weapons), but was cancelled due to cease of operation, and now it is available [here](https://github.com/Project-Unison/Crossworld-Custom-Weapons).
-
-A revival project, Project Unison R is currently on development.
